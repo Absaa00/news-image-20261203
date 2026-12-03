@@ -448,7 +448,8 @@ def render():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--output-dir", default=os.environ.get("OUTPUT_DIR", "/output"))
+    ap.add_argument("--output-dir", default=os.environ.get(
+        "MAKEFUN_OUTPUT_DIR", os.environ.get("OUTPUT_DIR", "/output")))
     args = ap.parse_args()
     png = encode_png(render())
     os.makedirs(args.output_dir, exist_ok=True)
