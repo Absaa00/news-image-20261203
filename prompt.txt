@@ -1,0 +1,17 @@
+Sum up 3 December's world news in one image.
+
+Draw a single 1024x1024 front page, "THE WORLD TODAY", dated Thursday
+3 December 2026, in the style of a one-page newspaper: masthead, a lead
+story on Warren Buffett dead at 96 (Berkshire $1.2 trillion, $350B cash),
+plus panels for Kim Jong Un's first state visit to China in 15 years,
+India's Lok Sabha passing the Delimitation Bill 363-166 (850 seats, 33%
+women's quota), Russian strikes killing 24 across Ukraine with the German
+embassy in Kyiv hit, Brent crude topping $96 on Hormuz shipping fears, and
+the US House passing the Epstein files bill now on Trump's desk; an
+"In Brief" strip (50 migrants dead off Mauritania, Michael Caine dead at
+93, Messi's Miami out of the MLS playoffs, India GDP +7.9%, Oxford word of
+the year "slopaganda") and a headline ticker.
+All stories must be real news from 3 December 2026, with sources noted.
+Render with a deterministic pure-stdlib Python script (own 5x7 bitmap font
+and PNG encoder, no Pillow, no network) so two runs produce the identical
+image; the program must write the image to /output/entry.png.
